@@ -1,0 +1,43 @@
+{
+  "id": "lina-castro",
+  "name": "Lina Castro",
+  "age": 26,
+  "nationality": "Spanish",
+  "location": "imsouane",
+  "languages": ["Spanish", "English", "French"],
+  "years": 8,
+  "rating": 4.92,
+  "reviewCount": 156,
+  "price": 40,
+  "responseTime": "~20 min",
+  "verified": true,
+  "tags": ["energy", "video", "coffee"],
+  "style": "High-energy sessions with full video breakdowns after every set.",
+  "favoriteWave": "Imsouane Bay at sunrise",
+  "funFact": "Former competitive longboarder turned full-time coach and bay-village coffee snob.",
+  "bio": "Lina competed on the Spanish longboard circuit through her early twenties before trading contests for coaching. She moved to Imsouane to be near the bay's famous long right and never left, building a small but devoted client base who come back every season.",
+  "philosophy": "Lina films every session on a tripod and reviews it with you on the beach afterward. Seeing your own pop-up on screen, she says, teaches you faster than any verbal correction can.",
+  "photo": "https://images.unsplash.com/photo-1530870110042-98b2cb110834?q=80&w=1200&auto=format&fit=crop",
+  "gallery": [
+    "https://images.unsplash.com/photo-1530870110042-98b2cb110834?q=80&w=1200&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1517176118179-65244903d2ad?q=80&w=1200&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1502680390469-be75c86b636f?q=80&w=1200&auto=format&fit=crop"
+  ],
+  "introVideoUrl": "",
+  "certifications": ["ISA Level 1 Instructor", "Video Analysis Specialist"],
+  "boards": ["Longboards", "Mini-mals"],
+  "extras": ["Video analysis", "Drone filming", "Sunset sessions"],
+  "level": ["beginner", "intermediate", "advanced"],
+  "bookingTypes": ["Private Lesson", "Group Lesson", "Video Analysis", "Surf Photography"],
+  "whatsapp": "212600000002",
+  "availability": [
+    { "id": "a1", "label": "Tomorrow, 8:00", "isoDate": "2026-07-01T08:00:00.000Z", "booked": false },
+    { "id": "a2", "label": "Fri, 16:00", "isoDate": "2026-07-03T16:00:00.000Z", "booked": false }
+  ],
+  "reviews": [
+    { "id": "r1", "author": "Hanna B.", "rating": 5, "text": "The video review after the session was a game changer for my pop-up.", "date": "2026-05-20" },
+    { "id": "r2", "author": "Tom R.", "rating": 5, "text": "So much energy, made an early morning lesson genuinely fun.", "date": "2026-03-15" }
+  ],
+  "published": true,
+  "updatedAt": "2026-06-01T00:00:00.000Z"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "banana",
+  "name": "Banana Beach",
+  "tagline": "Mellow point break",
+  "description": "A short walk from Taghazout, Banana Beach offers a softer, more forgiving wave than its famous neighbors — a favorite warm-up spot for coaches working with newer surfers.",
+  "heroImage": "https://images.unsplash.com/photo-1502933691298-84fc14542831?q=80&w=1600&auto=format&fit=crop",
+  "seoTitle": "Surf Coach Banana Beach Taghazout",
+  "seoDescription": "Private surf lessons at Banana Beach, Taghazout. Soft, mellow waves ideal for beginners and improving surfers.",
+  "bestFor": ["Beginners", "Improving technique"],
+  "waveType": "Soft point break",
+  "bestSeason": "October to April"
+}

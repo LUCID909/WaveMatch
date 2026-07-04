@@ -1,0 +1,43 @@
+{
+  "id": "sofia-bergmann",
+  "name": "Sofia Bergmann",
+  "age": 24,
+  "nationality": "German",
+  "location": "tamraght",
+  "languages": ["German", "English"],
+  "years": 6,
+  "rating": 4.88,
+  "reviewCount": 97,
+  "price": 30,
+  "responseTime": "~30 min",
+  "verified": true,
+  "tags": ["chill", "coffee", "video"],
+  "style": "Slow, technical breakdowns — perfect for nervous first-timers.",
+  "favoriteWave": "Tamraght's mellow point on a small day",
+  "funFact": "Moved from Berlin for one surf season in 2019 and never left.",
+  "bio": "Sofia came to Tamraght for what was meant to be a three-month surf season in 2019. Six years on, she runs small-group and family lessons out of the village, specializing in students who've never been in waves before and feel nervous about it.",
+  "philosophy": "No pressure, no time limit on the first wave. Sofia builds comfort in the whitewater before anything else, especially with kids and first-time adult learners.",
+  "photo": "https://images.unsplash.com/photo-1517176118179-65244903d2ad?q=80&w=1200&auto=format&fit=crop",
+  "gallery": [
+    "https://images.unsplash.com/photo-1517176118179-65244903d2ad?q=80&w=1200&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1502680390469-be75c86b636f?q=80&w=1200&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1455729552865-3658a5d39692?q=80&w=1200&auto=format&fit=crop"
+  ],
+  "introVideoUrl": "",
+  "certifications": ["ISA Level 1 Instructor", "Child Safety Certified"],
+  "boards": ["Soft-top boards", "Foam longboards"],
+  "extras": ["Family lessons", "Equipment rental", "Sunset sessions"],
+  "level": ["beginner"],
+  "bookingTypes": ["Private Lesson", "Group Lesson", "Surf Camp"],
+  "whatsapp": "212600000004",
+  "availability": [
+    { "id": "a1", "label": "Tomorrow, 15:00", "isoDate": "2026-07-01T15:00:00.000Z", "booked": false },
+    { "id": "a2", "label": "Fri, 16:00", "isoDate": "2026-07-03T16:00:00.000Z", "booked": false }
+  ],
+  "reviews": [
+    { "id": "r1", "author": "Claire M.", "rating": 5, "text": "Sofia was incredible with my two kids, both terrified at first and grinning by the end.", "date": "2026-05-02" },
+    { "id": "r2", "author": "Ben O.", "rating": 4, "text": "Calm, clear instructions, exactly what I needed as a total beginner.", "date": "2026-03-22" }
+  ],
+  "published": true,
+  "updatedAt": "2026-06-01T00:00:00.000Z"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "karim-idrissi",
+  "name": "Karim Idrissi",
+  "age": 31,
+  "nationality": "Moroccan",
+  "location": "anchor-point",
+  "languages": ["Arabic", "French", "English", "Spanish"],
+  "years": 14,
+  "rating": 4.95,
+  "reviewCount": 188,
+  "price": 45,
+  "responseTime": "~15 min",
+  "verified": true,
+  "tags": ["legend", "bigwave", "chill"],
+  "style": "Reads swell charts like a second language — sessions built around the best windows.",
+  "favoriteWave": "Anchor Point, dawn patrol",
+  "funFact": "Runs a small surf-trip planning side project for the village's other coaches.",
+  "bio": "Karim's been coaching at Anchor Point for fourteen years and speaks four languages fluently — useful for a wave that draws surfers from everywhere. He's known locally for an almost obsessive read on the forecast, scheduling sessions around the exact hour conditions peak.",
+  "philosophy": "Karim plans around the swell, not the clock. He'll move your lesson time the night before if the forecast says the morning window will be better than the one you booked.",
+  "photo": "https://images.unsplash.com/photo-1502933691298-84fc14542831?q=80&w=1200&auto=format&fit=crop",
+  "gallery": [
+    "https://images.unsplash.com/photo-1502933691298-84fc14542831?q=80&w=1200&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1530870110042-98b2cb110834?q=80&w=1200&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1517176118179-65244903d2ad?q=80&w=1200&auto=format&fit=crop"
+  ],
+  "introVideoUrl": "",
+  "certifications": ["ISA Level 2 Instructor", "Surf Guide License"],
+  "boards": ["Shortboards", "Fish boards", "Step-ups"],
+  "extras": ["Surf guiding", "Multi-day packages", "Airport pickup"],
+  "level": ["intermediate", "advanced"],
+  "bookingTypes": ["Private Lesson", "Surf Guiding", "Multi-day package", "Airport Pickup"],
+  "whatsapp": "212600000005",
+  "availability": [
+    { "id": "a1", "label": "Tomorrow, 8:00", "isoDate": "2026-07-01T08:00:00.000Z", "booked": false },
+    { "id": "a2", "label": "Sat, 8:00", "isoDate": "2026-07-04T08:00:00.000Z", "booked": false }
+  ],
+  "reviews": [
+    { "id": "r1", "author": "Jonas W.", "rating": 5, "text": "He moved our session by two hours and it was clearly the right call. Best waves of the trip.", "date": "2026-04-15" },
+    { "id": "r2", "author": "Priya D.", "rating": 5, "text": "Switched effortlessly between English and Spanish for our mixed group. Great guide.", "date": "2026-02-28" }
+  ],
+  "published": true,
+  "updatedAt": "2026-06-01T00:00:00.000Z"
+}

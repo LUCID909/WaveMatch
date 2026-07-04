@@ -1,0 +1,43 @@
+{
+  "id": "hamid-ouazzani",
+  "name": "Hamid Ouazzani",
+  "age": 34,
+  "nationality": "Moroccan",
+  "location": "devils-rock",
+  "languages": ["Arabic", "English", "French"],
+  "years": 17,
+  "rating": 4.99,
+  "reviewCount": 301,
+  "price": 55,
+  "responseTime": "~5 min",
+  "verified": true,
+  "tags": ["bigwave", "legend", "energy"],
+  "style": "No-nonsense, safety-first coaching for surfers ready to push their limits.",
+  "favoriteWave": "Devil's Rock on a big winter swell",
+  "funFact": "Has guided national teams through Morocco's heaviest reef breaks for a decade.",
+  "bio": "Hamid has spent seventeen years in the water around Devil's Rock, including a decade guiding national surf teams through heavy winter swells. He's the coach other coaches send their advanced students to when they're ready for something bigger.",
+  "philosophy": "Safety briefing first, every time, no exceptions — reef position, exit points, what the rip is doing that day. Hamid's students leave with real ocean judgment, not just a few good waves.",
+  "photo": "https://images.unsplash.com/photo-1455729552865-3658a5d39692?q=80&w=1200&auto=format&fit=crop",
+  "gallery": [
+    "https://images.unsplash.com/photo-1455729552865-3658a5d39692?q=80&w=1200&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1502933691298-84fc14542831?q=80&w=1200&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1530870110042-98b2cb110834?q=80&w=1200&auto=format&fit=crop"
+  ],
+  "introVideoUrl": "",
+  "certifications": ["ISA Level 3 Instructor", "Big Wave Safety", "Water Rescue"],
+  "boards": ["Performance shortboards", "Step-up boards", "Gun boards"],
+  "extras": ["Big wave guiding", "Drone filming", "Airport pickup"],
+  "level": ["advanced"],
+  "bookingTypes": ["Private Lesson", "Surf Guiding", "Airport Pickup", "Multi-day package"],
+  "whatsapp": "212600000003",
+  "availability": [
+    { "id": "a1", "label": "Thu, 7:30", "isoDate": "2026-07-02T07:30:00.000Z", "booked": false },
+    { "id": "a2", "label": "Sat, 8:00", "isoDate": "2026-07-04T08:00:00.000Z", "booked": false }
+  ],
+  "reviews": [
+    { "id": "r1", "author": "Felix N.", "rating": 5, "text": "Felt completely safe in the water even on a bigger day. Would book again in a heartbeat.", "date": "2026-04-28" },
+    { "id": "r2", "author": "Anya P.", "rating": 5, "text": "Hamid knows that reef better than anyone alive. Incredible guide.", "date": "2026-02-10" }
+  ],
+  "published": true,
+  "updatedAt": "2026-06-01T00:00:00.000Z"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "youssef-el-amrani",
+  "name": "Youssef El Amrani",
+  "age": 29,
+  "nationality": "Moroccan",
+  "location": "taghazout",
+  "languages": ["English", "French", "Arabic"],
+  "years": 12,
+  "rating": 4.97,
+  "reviewCount": 214,
+  "price": 35,
+  "responseTime": "~10 min",
+  "verified": true,
+  "tags": ["legend", "chill", "video"],
+  "style": "Patient, encouraging, big on reading the ocean before you ever paddle out.",
+  "favoriteWave": "Anchor Point, on a clean overhead swell",
+  "funFact": "Has surfed Anchor Point over 4,000 times and still paddles out every dawn.",
+  "bio": "Youssef grew up in Taghazout when it was still mostly a fishing village, and started teaching tourists to surf on borrowed boards before he was a teenager. Twelve years later he runs one of the most requested coaching practices on the point — known for slowing absolute beginners down just enough that the ocean stops feeling scary.",
+  "philosophy": "Every session starts on the sand. Youssef reads the swell, wind and tide with you before you touch the water, so you understand why a wave breaks the way it does, not just how to stand up on it.",
+  "photo": "https://images.unsplash.com/photo-1502680390469-be75c86b636f?q=80&w=1200&auto=format&fit=crop",
+  "gallery": [
+    "https://images.unsplash.com/photo-1502680390469-be75c86b636f?q=80&w=1200&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1502933691298-84fc14542831?q=80&w=1200&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1455729552865-3658a5d39692?q=80&w=1200&auto=format&fit=crop"
+  ],
+  "introVideoUrl": "",
+  "certifications": ["ISA Level 2 Instructor", "Surf Lifesaving Morocco", "First Aid Certified"],
+  "boards": ["Soft-top longboards", "Performance shortboards", "Fish boards"],
+  "extras": ["Equipment rental", "GoPro footage", "Sunrise sessions"],
+  "level": ["beginner", "intermediate"],
+  "bookingTypes": ["Private Lesson", "Group Lesson", "Video Analysis", "Multi-day package"],
+  "whatsapp": "212600000001",
+  "availability": [
+    { "id": "a1", "label": "Tomorrow, 8:00", "isoDate": "2026-07-01T08:00:00.000Z", "booked": false },
+    { "id": "a2", "label": "Tomorrow, 15:00", "isoDate": "2026-07-01T15:00:00.000Z", "booked": false },
+    { "id": "a3", "label": "Thu, 7:30", "isoDate": "2026-07-02T07:30:00.000Z", "booked": false }
+  ],
+  "reviews": [
+    { "id": "r1", "author": "Marta S.", "rating": 5, "text": "Got me standing up on day one. Patient and genuinely fun to be around.", "date": "2026-05-12" },
+    { "id": "r2", "author": "Daniel K.", "rating": 5, "text": "Best teacher I've had for anything, not just surfing. Explains the why behind everything.", "date": "2026-04-02" }
+  ],
+  "published": true,
+  "updatedAt": "2026-06-01T00:00:00.000Z"
+}
